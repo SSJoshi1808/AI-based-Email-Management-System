@@ -1,0 +1,280 @@
+1. User Authentication Module
+• Gmail login using OAuth
+• Secure user authentication
+• Session management
+• Logout functionality
+
+2. Email Dashboard Module
+• Fetch emails from Gmail API
+• Display inbox emails on dashboard
+• Show sender, subject, and date
+• Search and filter emails
+• Display complete email content
+• Show sender, receiver, subject, and timestamp
+• Allow users to perform AI operations on emails
+
+3. Email Translation Module
+• Translate email content into different languages
+• Support multiple languages
+• Display translated email text
+
+4.  Email Sentiment Analysis Module
+• Analyze emotional tone of email content
+• Classify email as positive, neutral, or negative
+• Display sentiment results
+
+5 Smart Email Generator Module
+• Generate email subject and body using AI
+• Allow users to edit generated email content
+• Insert generated email into compose section
+
+6. Email Scheduling Module
+• Allow users to schedule emails for future sending
+• Store scheduled email information
+• Automatically send email at scheduled time
+
+7. Task Extraction Module
+• Detect tasks or deadlines from email content
+• Extract action items from emails
+• Display tasks to users
+• Add task to calendar 
+
+ProjectMailMind@2026
+projectURL : https://your-supabase-project-id.supabase.co
+publishable key : your-supabase-publishable-key
+Direct connection string : postgresql://postgres:[YOUR-PASSWORD]@db.your-supabase-project-id.supabase.co:5432/postgres 
+
+client id : YOUR_GOOGLE_OAUTH_CLIENT_ID
+client secrete : YOUR_GOOGLE_OAUTH_CLIENT_SECRET
+
+additional features 
+Your project scope is already **very strong and industry-level** 👌 (AI + Gmail + automation).
+Now the goal is to add **USP (Unique Selling Points)** that make your project stand out from existing tools like Gmail Smart Compose, Outlook AI, etc.
+
+I’ll suggest **innovative but realistic features** (important for MCA project evaluation) — without changing your core topic.
+
+---
+
+# 🚀 🔥 UNIQUE USP IDEAS (Add these to your scope)
+
+## ⭐ 1. “Email Priority Score” (AI Decision Engine)
+
+👉 Not available directly in Gmail
+
+**Idea:**
+Instead of just showing emails, system assigns a **priority score (0–100)** based on:
+
+* Sender importance
+* Keywords (urgent, deadline, meeting)
+* Sentiment (angry email = high priority 😅)
+* Past interaction history
+
+**USP Line:**
+
+> “System intelligently ranks emails using AI-driven priority scoring to help users focus on high-impact emails first.”
+
+---
+
+## 🧠 2. “Context-Aware Smart Reply (Next Level AI)”
+
+👉 Existing tools give generic replies
+
+**Your Upgrade:**
+
+* Understand conversation thread
+* Generate reply based on:
+
+  * Previous emails
+  * User tone (formal/informal)
+  * Role (student / employee)
+
+**Example:**
+Instead of:
+
+> “Thanks, I will check.”
+
+It generates:
+
+> “Thank you for sharing the report. I will review it and get back to you by EOD.”
+
+---
+
+## ⏱️ 3. “Auto Follow-up Reminder System”
+
+👉 Missing in most email systems
+
+**Idea:**
+
+* Detect if email needs reply
+* If no reply sent → remind user after X hours/days
+
+**Extra Smart:**
+
+* Suggest follow-up email automatically
+
+**USP Line:**
+
+> “System ensures no important email is missed by providing intelligent follow-up reminders.”
+
+---
+
+## 📊 4. “Email Productivity Analytics Dashboard”
+
+👉 Very strong USP (for viva 🔥)
+
+Track:
+
+* Avg reply time
+* Pending emails
+* Response rate
+* Email workload
+
+**Visuals (charts):**
+
+* Weekly email activity
+* Stress level (based on sentiment)
+
+---
+
+## 🎯 5. “Goal-Based Email Assistant”
+
+👉 UNIQUE idea 💡
+
+User sets:
+
+* “Clear all emails in 2 hours”
+* “Reply to all clients today”
+
+System:
+
+* Suggests order
+* Tracks progress
+
+---
+
+## 🔍 6. “Duplicate / Similar Email Detection”
+
+👉 Useful for real-world
+
+* Detect repeated emails
+* Merge or group them
+
+---
+
+## 🔐 7. “Privacy Mode AI Processing (Highlight this strongly)”
+
+👉 Important USP
+
+You already mentioned:
+
+> Not storing emails
+
+Enhance it:
+
+* Process emails **in-memory only**
+* Show “Privacy Safe AI Processing” badge
+
+---
+
+## 🎤 8. “Voice-Based Email Interaction”
+
+👉 Very attractive feature
+
+User can:
+
+* Say: “Summarize this email”
+* Or: “Reply politely”
+
+---
+
+## 📅 9. “Email → Calendar Auto Sync”
+
+👉 Practical + impressive
+
+From email:
+
+* Extract meeting date/time
+* Add to calendar automatically
+
+---
+
+## ⚡ 10. “One-Click Smart Action Buttons”
+
+👉 UX USP
+
+Buttons like:
+
+* “Reply”
+* “Schedule”
+* “Mark as Task”
+* “Translate”
+
+All in one place
+
+---
+
+## 🤖 11. “AI Email Personality Customization”
+
+👉 SUPER UNIQUE
+
+User selects:
+
+* Formal
+* Friendly
+* Corporate
+* Casual
+
+AI replies based on personality
+
+---
+
+## 🧩 12. “Email Clustering (AI Inbox Categories)”
+
+👉 Better than Gmail tabs
+
+Cluster emails into:
+
+* Work
+* Finance
+* Promotions
+* Personal
+
+---
+
+# 💎 BEST USP COMBINATION (Recommended for your project)
+
+If you want **top 5 impactful USP**, choose:
+
+1. Email Priority Score
+2. Auto Follow-up Reminder
+3. Productivity Analytics Dashboard
+4. Context-Aware Smart Reply
+5. Privacy-first AI Processing
+
+👉 This combo = **industry-level project 🔥**
+
+---
+
+# 📝 HOW TO ADD IN YOUR SCOPE (Ready-made line)
+
+You can paste this:
+
+> Additionally, the system introduces unique features such as AI-based Email Priority Scoring, Auto Follow-up Reminders, Context-Aware Smart Reply Generation, Email Productivity Analytics Dashboard, and Privacy-first AI Processing. These features differentiate the system from existing email platforms by enhancing user productivity, ensuring no important communication is missed, and maintaining data privacy.
+
+---
+
+# 🎯 Final Tip (Important for Viva)
+
+When examiner asks:
+👉 “What is unique in your project?”
+
+You say:
+
+> “Unlike existing systems, our project not only analyzes emails but also intelligently prioritizes, tracks user productivity, and ensures follow-ups using AI, making it a proactive email assistant rather than a reactive tool.”
+
+---
+
+If you want, I can:
+✅ Add these USP directly into your **scope document professionally**
+✅ Or update your **modules section with these features**
+✅ Or help you create **PPT content for viva** 🎤
